@@ -1,1 +1,10 @@
-Welcome to the Fighter wiki!
+# Fighter
+## Art:
+16- Bit
+## Technology:
+LOVE?
+## Team:
+
+**Coding:** Nilxoc, Sandra ,Zoljinx
+
+**Art:** sweetpotatofrye , Zoljinx(?)
