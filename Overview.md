@@ -4,5 +4,7 @@
 ## Technology:
 LOVE?
 ## Team:
-Coding:Nilxoc, Sandra ,Zoljinx
-Art: sweetpotatofrye , Zoljinx(?)
+
+**Coding:** Nilxoc, Sandra ,Zoljinx
+
+**Art:** sweetpotatofrye , Zoljinx(?)
