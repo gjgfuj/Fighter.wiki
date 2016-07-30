@@ -2,7 +2,7 @@
 ## Art:
 16- Bit
 ## Technology:
-LOVE?
+love2d.org
 ## Team:
 
 **Coding:** Nilxoc, Sandra, Zoljinx
