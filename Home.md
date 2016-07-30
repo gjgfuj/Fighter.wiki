@@ -5,6 +5,6 @@
 LOVE?
 ## Team:
 
-**Coding:** Nilxoc, Sandra ,Zoljinx
+**Coding:** Nilxoc, Sandra, Zoljinx
 
-**Art:** sweetpotatofrye , Benalki,Zoljinx(?)
+**Art:** sweetpotatofrye , Benalki, Zoljinx(?)
